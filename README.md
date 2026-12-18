@@ -275,3 +275,9 @@ Discharge Workflow (Initiated by Staff → Finalised by Admin → Bed Released)
 - **Lab & Pharmacy Modules:** Diagnostic test ordering, lab report uploads, and pharmacy stock/dispensing integration.
 - **PDF & Print Exports:** One-click printable OPD prescriptions, itemized invoices, and discharge summaries.
 - **Audit Logging & Notifications:** Activity audit trail for sensitive operations and SMS/email reminders for appointments and billing.
+
+## Project Screenshot Samples
+
+### Login Page
+![Login Page](./<img width="1917" height="927" alt="login png" src="https://github.com/user-attachments/assets/dfacd965-13ef-45f8-9abb-bdd6699c7b05" />
+)
