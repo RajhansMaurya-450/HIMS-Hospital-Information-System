@@ -279,5 +279,32 @@ Discharge Workflow (Initiated by Staff → Finalised by Admin → Bed Released)
 ## Project Screenshot Samples
 
 ### Login Page
-![Login Page](./<img width="1917" height="927" alt="login png" src="https://github.com/user-attachments/assets/dfacd965-13ef-45f8-9abb-bdd6699c7b05" />
+(<img width="1917" height="927" alt="login png" src="https://github.com/user-attachments/assets/dfacd965-13ef-45f8-9abb-bdd6699c7b05" />
 )
+
+### Dashboard
+<img width="1900" height="928" alt="Dashboard png" src="https://github.com/user-attachments/assets/45e4c229-6ea2-44d6-99d7-63a418e16ed6" />
+
+### Patients Management
+<img width="1897" height="928" alt="Patients png" src="https://github.com/user-attachments/assets/389f6937-b645-414d-ac5a-8fb7935e3ded" />
+
+### Doctors Management
+<img width="1902" height="927" alt="Doctors png" src="https://github.com/user-attachments/assets/7bfb41d8-de9d-49cc-8005-bd9dc0725490" />
+
+### Appointment Management
+<img width="1896" height="927" alt="Appointment png" src="https://github.com/user-attachments/assets/19990717-f0a4-4799-ac21-958b398e78b2" />
+
+### Consultation Management
+<img width="1896" height="926" alt="consultation png" src="https://github.com/user-attachments/assets/f4ed27a3-a851-4edb-aae1-f3d1b7b26061" />
+
+### Admission Management
+<img width="1897" height="927" alt="Admisssion png" src="https://github.com/user-attachments/assets/e41937bd-fab8-476d-a82f-5bc0c132fa38" />
+
+### Bed Management
+<img width="1897" height="927" alt="Bed png" src="https://github.com/user-attachments/assets/47b53604-d4f2-4025-8f23-1b14ae4c0add" />
+
+### Biling
+<img width="1896" height="926" alt="Biling png" src="https://github.com/user-attachments/assets/a812503e-31b2-4d59-8a25-c0ab202042c2" />
+
+### Dishcharge
+<img width="1896" height="925" alt="Dishcharge png" src="https://github.com/user-attachments/assets/44761d63-230f-4de7-a797-be62e3b4a29f" />
