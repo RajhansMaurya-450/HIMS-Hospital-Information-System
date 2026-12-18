@@ -54,6 +54,13 @@ app.get("/", (req, res) => {
   });
 });
 
+app.get("/health", (req, res) => {
+  res.status(200).json({
+    success: true,
+    message: "HIMS API is healthy",
+  });
+});
+
 //Start server after DB connection
 const startServer = async () => {
   try {
