@@ -4,6 +4,9 @@ A full-stack **Hospital Information Management System (HIMS)** built with **Reac
 
 ---
 
+## Live Demo
+https://hims-hospital-management-system-xi.vercel.app/login
+
 ## Key Features
 
 - **Authentication & Session Security:** JWT-based login, server-side token revocation on logout (`TokenBlacklist` with MongoDB TTL cleanup), password hashing with `bcryptjs`, and role-based route protection.
